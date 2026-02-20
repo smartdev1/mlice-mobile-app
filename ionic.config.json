@@ -1,0 +1,7 @@
+{
+  "name": "mlice-beaute",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
